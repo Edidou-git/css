@@ -1,0 +1,53 @@
+body{background-color: beige;}
+h1{background-color:rgb(32, 29, 173);
+    color: #fff;
+    text-align: center;
+
+    border-radius: 6px;
+    transition-property: width;
+    transition-duration: 1s;
+    transition-timing-function:linear;
+    transition-delay :3s;
+     }
+    h1:hover{color: blueviolet;
+    
+                background-color:black ;
+                border-radius: 50%;
+    }
+    h1:active{color: burlywood;
+            
+               background-color:rgb(184, 97, 211) ;
+    }
+.galerie{display: flex;
+         flex-wrap: wrap;
+         gap: 25px;
+         justify-content: center;
+}
+section img:nth-child(odd){border-radius: 8px;
+                            border: black;}
+.plat img{width: 100%;
+      text-align: center;
+      font-family: Arial, Helvetica, sans-serif;
+      border-radius: 7px;
+      filter: blur(5px);
+      transition:filter 0.5s ease;}
+
+.plat{ width: 3OOpx;
+    text-align: center;
+
+}
+.plat:hover img{
+    filter: blur(0);
+}
+.drink{width:40% ;
+text-align: center;}
+.skip{ position: absolute;
+       top: -1000px;
+       left: 0;
+       color: #fff;
+       background-color: black;
+       padding: 10px;
+       z-index: 1000;
+       text-decoration: dashed;}
+.skip:focus{top:10px ;
+            left: 10px;}
